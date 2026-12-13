@@ -3,6 +3,7 @@ import HeroSection from "@/components/HeroSection";
 import AboutStrip from "@/components/AboutStrip";
 import TrackRecordSection from "@/components/TrackRecordSection";
 import ServicesSection from "@/components/ServicesSection";
+import NigehbaanSection from "@/components/NigehbaanSection";
 import HowWeWorkSection from "@/components/HowWeWorkSection";
 import TeamSection from "@/components/TeamSection";
 import WhoWeServeSection from "@/components/WhoWeServeSection";
@@ -18,6 +19,7 @@ const Index = () => {
       <AboutStrip />
       <TrackRecordSection />
       <ServicesSection />
+      <NigehbaanSection />
       <HowWeWorkSection />
       <TeamSection />
       <WhoWeServeSection />

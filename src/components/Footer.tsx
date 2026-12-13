@@ -11,7 +11,7 @@ const Footer = () => {
               <img src={jbLogo} alt="JB Agile" className="h-10 w-auto" />
             </div>
             <p className="font-body text-sm leading-relaxed" style={{ color: "#A99C8C" }}>
-              We integrate what's disconnected. We orchestrate what matters.
+              We make organizations AI-native, and prove it's under control.
             </p>
           </div>
 
@@ -20,7 +20,7 @@ const Footer = () => {
               Navigation
             </p>
             <div className="space-y-2">
-              {["Home", "Track Record", "Services", "How We Work", "Team", "Who We Serve", "About", "Contact"].map((l) => (
+              {["Home", "Track Record", "Services", "Nigehbaan", "How We Work", "Team", "Who We Serve", "About", "Contact"].map((l) => (
                 <Link
                   key={l}
                   to={l === "Home" ? "/" : l === "Contact" ? "/contact" : `/#${l.toLowerCase().replace(/ /g, "-")}`}
@@ -38,7 +38,7 @@ const Footer = () => {
               Services
             </p>
             <div className="space-y-2">
-              {["System Integration", "Journey Orchestration"].map((s) => (
+              {["AI-Native Transformation", "Agents, Integration & Orchestration", "Training & Enablement", "Assurance & AI Governance"].map((s) => (
                 <p key={s} className="font-body text-sm" style={{ color: "#A99C8C" }}>
                   {s}
                 </p>

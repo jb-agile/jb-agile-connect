@@ -18,13 +18,14 @@ const AboutStrip = () => {
             className="grid lg:grid-cols-2 gap-12 items-start">
             
             <p className="font-heading text-3xl lg:text-4xl italic text-accent font-bold leading-snug">
-              "Most vendors hand you a system. We stay until you're running on it."
+              "Agents do the work. Humans do the judgment. Governance makes it safe."
             </p>
             <p className="font-body text-lg leading-relaxed" style={{ color: "#A1A1AA" }}>
-              Most integration vendors hand you a working system and move on. Most process
-              consultants hand you a roadmap and leave the building to someone else. We do both —
-              one team designs the integration, builds it, and stays through rollout to make sure
-              your organization actually runs on it.
+              Most AI programmes stall between the pilot and the real operation. The process data is
+              fragmented, nobody owns what the agent decided, and there is no trail an auditor would
+              accept. We close that gap. One team redesigns the process, builds the agents and the
+              integration underneath them, trains your people, and puts the controls in place that
+              let you scale AI with confidence instead of crossing your fingers.
             </p>
           </motion.div>
         </div>

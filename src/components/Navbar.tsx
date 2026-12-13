@@ -17,10 +17,9 @@ const Navbar = () => {
   const navLinks = [
     { label: "Track Record", href: "/#track-record" },
     { label: "Services", href: "/#services" },
+    { label: "Nigehbaan", href: "/#nigehbaan" },
     { label: "Operational Assurance", href: "/operational-assurance" },
     { label: "How We Work", href: "/#how-we-work" },
-    { label: "Team", href: "/#team" },
-    { label: "Who We Serve", href: "/#who-we-serve" },
     { label: "About", href: "/#about" },
   ];
 
@@ -54,20 +53,20 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden xl:flex items-center gap-7">
           {navLinks.map((link) => (
             <Link
               key={link.label}
               to={link.href}
               onClick={() => handleNavClick(link.href)}
-              className="font-body text-sm font-medium text-text-light/80 hover:text-accent transition-colors"
+              className="whitespace-nowrap font-body text-sm font-medium text-text-light/80 hover:text-accent transition-colors"
             >
               {link.label}
             </Link>
           ))}
           <Link
             to="/contact"
-            className="bg-accent hover:bg-accent-hover text-primary-foreground font-body text-sm font-medium px-6 py-2.5 rounded-full transition-colors"
+            className="whitespace-nowrap bg-accent hover:bg-accent-hover text-primary-foreground font-body text-sm font-medium px-6 py-2.5 rounded-full transition-colors"
           >
             Book a Discovery Call
           </Link>
@@ -75,7 +74,7 @@ const Navbar = () => {
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden text-text-light"
+          className="xl:hidden text-text-light"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
         >
@@ -94,7 +93,7 @@ const Navbar = () => {
         <motion.div
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden bg-[#2B1D16]/95 backdrop-blur-md border-t border-white/10 px-6 pb-6"
+          className="xl:hidden bg-[#2B1D16]/95 backdrop-blur-md border-t border-white/10 px-6 pb-6"
         >
           {navLinks.map((link) => (
             <Link
