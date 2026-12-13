@@ -15,7 +15,7 @@ const MissionSection = () => {
           className="grid lg:grid-cols-2 gap-16 items-start"
         >
           <h2 className="font-heading text-4xl lg:text-5xl font-extrabold text-text-light leading-tight max-w-[480px]">
-            We're not consultants who parachute in with a report. We build what your business actually needs.
+            We don't hand you an AI strategy deck. We change how your organization works, and we stay to prove it.
           </h2>
 
           <div className="space-y-10">
@@ -24,9 +24,9 @@ const MissionSection = () => {
                 Mission
               </p>
               <p className="font-body text-lg leading-relaxed" style={{ color: "#A1A1AA" }}>
-                To turn fragmented, disconnected systems into the visibility and control
-                operations teams need — integrating what's broken, then building the orchestration
-                layer that keeps it running.
+                To make organizations AI-native: agents doing the work, people making the judgment
+                calls, and governance strong enough that leaders, auditors and regulators can trust
+                the result.
               </p>
             </div>
             <div>
@@ -34,9 +34,9 @@ const MissionSection = () => {
                 Vision
               </p>
               <p className="font-body text-lg leading-relaxed" style={{ color: "#A1A1AA" }}>
-                To be the partner organizations call when their systems don't talk to each other,
-                bringing a reusable orchestration approach, refined across many engagements, to
-                every new domain we enter.
+                A future where AI runs a large share of every organization's operations, and every
+                automated decision is visible, accountable and provably under control. JB Agile
+                builds that future with our clients; Nigehbaan is how they prove it.
               </p>
             </div>
           </div>

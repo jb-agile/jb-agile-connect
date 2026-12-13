@@ -16,19 +16,19 @@ const HeroSection = () => {
           >
             <p className="font-mono text-sm text-accent mb-6">
               <span className="text-text-light/30">// </span>
-              Systems integration & orchestration
+              AI-native transformation, under control
             </p>
 
             <h1 className="font-heading text-5xl sm:text-6xl lg:text-7xl leading-[1.08] mb-6 font-extrabold text-text-light">
-              From connected systems
+              We make your organization
               <br />
-              to intelligent orchestration —
+              AI-native.
               <br />
-              <span className="text-accent">powered by AI.</span>
+              <span className="text-accent">And prove it's under control.</span>
             </h1>
 
             <p className="font-body text-xl max-w-[560px] mt-6 leading-relaxed" style={{ color: "#A99C8C" }}>
-              Integration gets your systems talking to each other. We go further — building the workflows, dashboards, and alerts that give you real-time visibility and control over the process those systems support.
+              AI agents do the work. Your people make the judgment calls. Governance is built in from day one, not bolted on after something goes wrong. We redesign how your organization runs, train your teams to work alongside agents, and give you the evidence that every automated step stays inside the rules.
             </p>
 
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4 mt-10">

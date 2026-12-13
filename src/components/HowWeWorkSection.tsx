@@ -13,13 +13,13 @@ const steps = [
   {
     num: "02",
     title: "Process Discovery & Diagnosis",
-    body: "We embed with your team — running workshops, stakeholder interviews, and hands-on process observation — to build a clear map of how work actually flows, where the friction lives, and where integration or orchestration will have the most impact.",
+    body: "We embed with your team — running workshops, stakeholder interviews, and hands-on process observation — to build a clear map of how work actually flows, where the friction lives, and which steps agents could own while people keep the judgment calls.",
     icon: Search,
   },
   {
     num: "03",
     title: "Solution Design",
-    body: "With a shared understanding of the landscape, we design the path forward together with your team — defining what to integrate first, what the orchestration layer needs to show, and how the solution fits your existing workflows and roles.",
+    body: "With a shared understanding of the landscape, we design the path forward together with your team — defining which steps agents own, which steps a person approves, what the systems underneath need to provide, and the controls and evidence each step must produce.",
     icon: PenTool,
   },
   {
@@ -31,13 +31,13 @@ const steps = [
   {
     num: "05",
     title: "Enablement & Handover",
-    body: "Before we step back, your team is fully equipped to own and evolve the solution independently — managing workflows, maintaining AI components, and continuing to improve without relying on us.",
+    body: "Before we step back, your team is fully equipped to own and evolve the solution independently — directing agents, reviewing their output, maintaining the controls, and extending AI to the next process without relying on us.",
     icon: Handshake,
   },
   {
     num: "06",
     title: "Ongoing Partnership",
-    body: "Transformation doesn't end at handover. Many clients maintain an ongoing relationship — bringing us back for new process domains, emerging AI capabilities, or periodic reviews as their organization evolves.",
+    body: "Transformation doesn't end at handover. Many clients maintain an ongoing relationship — bringing us back for new process domains, emerging AI capabilities, and periodic control reviews, with Nigehbaan keeping watch in between.",
     icon: Repeat2,
   },
 ];

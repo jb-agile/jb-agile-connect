@@ -5,17 +5,17 @@ const personas = [
   {
     title: "COOs & Heads of Operations",
     quote:
-      "I know exactly where processes break down, where my teams are spending time they shouldn't be, and where we're leaving value on the table. I'm ready to fix it.",
+      "I know where my teams lose time to manual work. I want agents to take that load, but I can't afford something going wrong that nobody notices.",
   },
   {
     title: "CEOs & Founders",
     quote:
-      "I have a clear vision for where the organization needs to go — I need a partner to help design and execute the path without disrupting what's already working.",
+      "My board is asking what our AI plan is. I need a partner who will actually make us AI-native, not hand me a strategy deck and leave.",
   },
   {
     title: "CTOs & Heads of Engineering",
     quote:
-      "My systems all work fine in isolation. What I don't have is one place that shows me the whole process end-to-end — or tells me when something's about to break.",
+      "My systems work in isolation, so agents can't see the whole process. I need the data joined up and controls I can show an auditor before we automate anything that matters.",
   },
 ];
 
@@ -36,13 +36,13 @@ const WhoWeServeSection = () => {
             Who We Work With
           </p>
           <h2 className="font-heading text-4xl lg:text-5xl font-extrabold text-text-dark mb-6">
-            Built for the people who feel the fragmentation first
+            Built for leaders who have to make AI work, and answer for it
           </h2>
           <p className="font-body text-lg max-w-[700px] mx-auto leading-relaxed" style={{ color: "#52525B" }}>
-            We work with organizations whose systems don't talk to each other — and where that
-            gap is costing time, money, or visibility. Our methodology is domain-agnostic; the
-            pain is the same whether it shows up in a contact center, a hospital, or a customs
-            office.
+            We work with organizations under real pressure to adopt AI, often in regulated
+            sectors where a mistake is expensive and has to be explained. Our method is
+            domain-agnostic: the question is the same in a bank, a contact center, a hospital or a
+            customs office. What can agents safely do, and how do you prove it?
           </p>
         </motion.div>
 

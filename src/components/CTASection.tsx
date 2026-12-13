@@ -16,12 +16,12 @@ const CTASection = () => {
           transition={{ duration: 0.6 }}
         >
           <h2 className="font-heading text-4xl lg:text-5xl font-extrabold text-text-light mb-6">
-            Where are your systems fighting each other?
+            Where could agents take the load, safely?
           </h2>
           <p className="font-body text-lg max-w-2xl mx-auto mb-10" style={{ color: "#A99C8C" }}>
-            Start with a conversation about where the fragmentation actually costs you — manual
-            handoffs, duplicate data entry, the report nobody trusts. No pitch, no pressure. Just
-            an honest read on whether integration, orchestration, or both is the right first move.
+            Start with a conversation about one process where manual work, handoffs or audit
+            exposure cost you the most. No pitch, no pressure. Just an honest read on what agents
+            could own, what your people should keep, and the controls you would need to prove it.
           </p>
           <div className="flex flex-wrap justify-center items-center gap-x-8 gap-y-4">
             <Link

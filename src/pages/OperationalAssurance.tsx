@@ -196,7 +196,10 @@ const faqs: { q: string; a: ReactNode }[] = [
         The problem we are solving is an operations problem: the journey is not visible, records
         do not agree, exceptions have no owner, and evidence has to be reconstructed by hand. AI is
         how we close that gap at each step of the method above, under explicit human authority with
-        a full audit trail, not a technology badge layered on top. See{" "}
+        a full audit trail, not a technology badge layered on top. It is also the bridge to running
+        more of the operation on AI: once a journey is visible, reconciled and owned, agents can
+        take on more of it with defined authority, and the same trail proves they stayed inside the
+        rules. See{" "}
         <a href="#method" className="text-[color:var(--acci)] hover:underline">
           How we do it
         </a>{" "}
@@ -227,7 +230,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: "Do you build a platform we then depend on you for?",
-    a: "No standalone software platform is sold. We design and implement using established integration, workflow, and cloud infrastructure appropriate to your environment, and hand it over with training and operating procedures. The Managed Improvement service exists because assurance decays without tending, not because we hold the keys.",
+    a: "No. The assurance layer is built on established integration, workflow, and cloud infrastructure appropriate to your environment, and handed over with training and operating procedures. If you want continuous, independent monitoring on top, Nigehbaan, our monitoring and evidence platform, is an option, not a condition. The Managed Improvement service exists because assurance decays without tending, not because we hold the keys.",
   },
   {
     q: "Who owns the code, the configuration, and the data?",
@@ -247,7 +250,7 @@ const faqs: { q: string; a: ReactNode }[] = [
   },
   {
     q: "How is this different from a generic systems integrator?",
-    a: "We do not do generic AI transformation or undefined automation. We start from one operational journey with a measurable consequence in delay, leakage, or audit exposure, and build the assurance loop around it: map, track, reconcile, detect, resolve, prove. An integrator is typically accountable for the interface working. We are accountable for the operation being controllable.",
+    a: "We do not do AI transformation without control, or automation nobody can explain. We start from one operational journey with a measurable consequence in delay, leakage, or audit exposure, and build the assurance loop around it: map, track, reconcile, detect, resolve, prove. An integrator is typically accountable for the interface working. We are accountable for the operation being controllable.",
   },
   {
     q: "What do you need from us to start?",
